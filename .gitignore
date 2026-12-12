@@ -1,5 +1,41 @@
+# Gradle
 .gradle/
 build/
+
+# Gradle wrapper downloads
+.gradle-home/
+
+# IDE
 .idea/
-run/
+.vscode/
 *.iml
+*.ipr
+*.iws
+
+# Game run directories
+run/
+runs/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs and crash reports
+*.log
+crash-reports/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration
+*.local
+*.env
+.env.*
