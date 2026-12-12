@@ -4,8 +4,9 @@
   "version": "${version}",
   "name": "Display Extensions",
   "description": "Adds configurable collisions for block and item display entities.",
+  "icon": "assets/display_extensions/icon.png",
   "authors": [
-    "CMDev"
+    "Vadim0102"
   ],
   "license": "Apache-2.0",
   "environment": "*",
