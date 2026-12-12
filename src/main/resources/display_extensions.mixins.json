@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "pw.cmdev.fox.displayextensions.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BlockDisplayAccessMixin",
+    "DisplayTransformMixin",
+    "EntityGetterMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
