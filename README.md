@@ -97,4 +97,4 @@ Install Fabric Loader and Fabric API on the client. On a Fabric server, install 
 
 ## License
 
-Licensed under Apache-2.0. See the project sources and the upstream repository for attribution and license details.
+Licensed under Apache-2.0. See [LICENSE](LICENSE) for the full license text.
